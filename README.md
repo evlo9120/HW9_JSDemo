@@ -29,6 +29,7 @@
 2. Your **GitHub Pages link**
 
    https://github.com/evlo9120/HW9_JSDemo.git
+   https://evlo9120.github.io/HW9_JSDemo/
 
 
 4. Path to a screenshot file of the finished webpage
