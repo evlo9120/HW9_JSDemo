@@ -1,0 +1,56 @@
+/* Page-wide settings: font, colors, and a readable line length */
+body {
+  font-family: Georgia, "Times New Roman", serif;
+  line-height: 1.6;
+  color: #1f2a37;
+  background-color: #eef2f1;
+  max-width: 720px;      
+  margin: 0 auto;        /* centers page */
+  padding: 1.5rem;
+}
+
+h1 {
+  font-size: 2.2rem;
+  margin-bottom: 1.5rem;
+}
+
+/* presents each panel as a "card" */
+section {
+  background-color: #ffffff;
+  border: 1px solid #c9d4d1;
+  border-left: 6px solid #2f6f62; 
+  border-radius: 6px;
+  padding: 1rem 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+h2 {
+  margin-top: 0;
+  font-size: 1.3rem;
+  color: #2f6f62;
+}
+
+
+ul {
+  padding-left: 1.2rem;
+}
+
+li {
+  margin-bottom: 0.9rem;
+}
+
+
+.message {
+  display: block;
+  margin-top: 0.2rem;
+  font-style: italic;
+  color: #6b3f1d;
+}
+
+
+code {
+  font-family: Consolas, Menlo, monospace;
+  background-color: #eef2f1;
+  padding: 0.05rem 0.3rem;
+  border-radius: 3px;
+}
