@@ -28,7 +28,7 @@
 
 2. Your **GitHub Pages link**
 
-   https://github.com/evlo9120/HW9_JSDemo.git
+   https://github.com/evlo9120/HW9_JSDemo.git  
    https://evlo9120.github.io/HW9_JSDemo/
 
 
